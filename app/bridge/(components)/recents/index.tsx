@@ -14,7 +14,7 @@ export const Recents = () => {
     <Card className={s.recents}>
       <Heading
         icon="hugeicons:blockchain-05"
-        title="Recent Bridge Transactions"
+        title="Global recent bridge transactions"
       ></Heading>
       <Transactions transactions={lastBridgeTxs} />
     </Card>
